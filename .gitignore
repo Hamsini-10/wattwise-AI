@@ -1,0 +1,5 @@
+electricity.csv
+*.zip
+*.db
+__pycache__/
+model.joblib
