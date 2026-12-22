@@ -3,3 +3,5 @@ electricity.csv
 *.db
 __pycache__/
 model.joblib
+
+bdg2_sample.csv
